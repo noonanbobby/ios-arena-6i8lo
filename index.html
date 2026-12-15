@@ -3,10 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arena 6i8lo</title>
+  <title>NullMark — Redact PDF &amp; Photos Offline</title>
+  <style>
+    :root { --bg:#0B0D11; --surface:#14181F; --border:rgba(255,255,255,0.1); --emerald:#10D98B; --text:#F6F8FC; --muted:#9DA9BD; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
+    .badge { display:inline-block; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; font-weight:700; color:var(--emerald); background:rgba(16,217,139,0.14); border:1px solid rgba(16,217,139,0.35); padding:6px 12px; border-radius:999px; letter-spacing:0.08em; }
+    h1 { font-size:38px; line-height:1.15; margin:18px 0 12px; letter-spacing:-0.02em; }
+    p.lead { font-size:18px; color:var(--muted); margin:0 0 28px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:28px 0; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:16px; color:var(--text); }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    a.btn { display:inline-block; text-decoration:none; font-weight:700; font-size:14px; padding:12px 18px; border-radius:12px; border:1px solid var(--border); color:var(--text); background:var(--surface); }
+    a.btn.primary { background:var(--emerald); color:#091013; border-color:var(--emerald); }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
 </head>
 <body>
-  <h1>Arena 6i8lo</h1>
-  <p>Placeholder page for iOS App Store legal and support documentation.</p>
+  <div class="wrap">
+    <span class="badge">100% ON-DEVICE · DATA NOT COLLECTED</span>
+    <h1>NullMark: Redact PDF &amp; Photos</h1>
+    <p class="lead">Permanently blackout sensitive text, auto-detect SSNs and account numbers, blur faces, and scrub hidden GPS &amp; EXIF metadata — completely offline on your iPhone.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>True Flattened PDF Redaction</h3>
+        <p>Burns redactions directly into high-DPI flattened pages so hidden text can never be selected or copy-pasted underneath.</p>
+      </div>
+      <div class="card">
+        <h3>Offline Vision PII &amp; Face Detection</h3>
+        <p>Spots SSNs, card numbers, bank accounts, emails, phones, addresses, custom rules, and faces directly on your device.</p>
+      </div>
+      <div class="card">
+        <h3>EXIF &amp; GPS Metadata Scrubber</h3>
+        <p>Inspects and removes GPS coordinates, camera fingerprints, timestamps, and PDF author tags before you share.</p>
+      </div>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">Privacy Policy</a>
+      <a class="btn" href="./terms.html">Terms of Use</a>
+      <a class="btn" href="./support.html">Support &amp; FAQ</a>
+    </div>
+    <footer>&copy; 2026 NullMark. All processing runs locally on your iPhone.</footer>
+  </div>
 </body>
 </html>

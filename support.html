@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — NullMark</title>
+  <style>
+    :root { --bg:#0B0D11; --surface:#14181F; --border:rgba(255,255,255,0.1); --emerald:#10D98B; --text:#F6F8FC; --muted:#A5B1C4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:740px; margin:0 auto; padding:40px 20px 64px; }
+    .nav { margin-bottom:24px; font-size:14px; }
+    .nav a { color:var(--emerald); text-decoration:none; font-weight:600; }
+    h1 { font-size:32px; margin:0 0 8px; }
+    p.lead { color:var(--muted); margin-bottom:28px; }
+    .faq { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:18px 20px; margin-bottom:14px; }
+    .faq h3 { margin:0 0 6px; font-size:16px; color:var(--text); }
+    .faq p { margin:0; font-size:14.5px; color:var(--muted); }
+    a { color:var(--emerald); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav"><a href="./index.html">&larr; NullMark Home</a></div>
+    <h1>NullMark Support</h1>
+    <p class="lead">Need help redacting a PDF, scrubbing photo EXIF data, or restoring a purchase? Find answers below or reach us directly.</p>
+
+    <div class="faq">
+      <h3>Are my documents or photos ever uploaded to a server?</h3>
+      <p>Never. NullMark runs 100% locally on your iPhone using Apple Vision, CoreImage, and PDFKit. You can turn on Airplane Mode and every redaction, OCR scan, and metadata scrub still works identically.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can someone copy-paste text from underneath a NullMark blackout bar?</h3>
+      <p>No. Unlike simple PDF markup tools, NullMark rasterizes and flattens every exported page into clean pixel layers and strips PDF author/creator metadata. The post-export Zero-Leak Audit verifies 0 selectable characters remain.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I restore my NullMark Pro purchase on a new iPhone?</h3>
+      <p>Open NullMark, tap the <strong>Rules &amp; Vault</strong> tab (or the upgrade screen), and tap <strong>Restore Purchases</strong> while signed into the same Apple Account.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I cancel or manage my subscription?</h3>
+      <p>Open iPhone <strong>Settings &gt; your Apple Account name &gt; Subscriptions &gt; NullMark</strong>, or tap <em>Manage Subscriptions</em> inside the Rules &amp; Vault tab.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Direct Support Contact</h3>
+      <p>Email: <a href="mailto:noonanbobby+nullmark@gmail.com">noonanbobby+nullmark@gmail.com</a><br>
+      Legal: <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Use</a></p>
+    </div>
+  </div>
+</body>
+</html>
