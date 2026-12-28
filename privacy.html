@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — NullMark</title>
+  <meta name="apple-itunes-app" content="app-id=6847401488">
+  <link rel="canonical" href="https://tandemappdev.com/nullmark/privacy/">
+  <title>Privacy Policy — NullMark: Redact PDF &amp; Photos</title>
   <style>
     :root { --bg:#0B0D11; --surface:#14181F; --border:rgba(255,255,255,0.1); --emerald:#10D98B; --text:#F6F8FC; --muted:#A5B1C4; }
     * { box-sizing:border-box; }
@@ -17,41 +19,43 @@
     h2 { font-size:19px; margin:28px 0 8px; color:var(--text); }
     p, li { color:var(--muted); font-size:15px; }
     ul { padding-left:20px; }
+    a { color:var(--emerald); }
+    code { color:var(--text); background:rgba(255,255,255,0.08); padding:2px 6px; border-radius:6px; font-size:13px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="nav"><a href="./index.html">&larr; NullMark Home</a></div>
+    <div class="nav"><a href="./index.html">&larr; NullMark Home</a> &middot; <a href="https://tandemappdev.com/nullmark/privacy/">Canonical Policy on TandemAppDev.com</a></div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective Date: December 14, 2026 &middot; App: NullMark: Redact PDF &amp; Photos &middot; Tandem App Dev</p>
+    <div class="updated">Effective Date: December 27, 2026 &middot; Published by Tandem App Development</div>
 
     <div class="box">
-      <strong style="color:#10D98B;">Summary — Data Not Collected:</strong> NullMark performs 100% of document scanning, Vision OCR, face detection, redaction, and metadata scrubbing strictly on your device. We do not collect, transmit, store, sell, or share any personal data, documents, photos, or analytics.
+      <strong style="color:#10D98B;">Zero Data Collection Guarantee:</strong> NullMark processes every PDF, photo, camera scan, Apple Vision OCR scan, face &amp; barcode detection, redaction flattening, and EXIF/GPS metadata scrub <strong>100% locally on your iPhone or iPad</strong> — even in Airplane Mode. We have no upload servers, no user accounts, and no advertising or analytics SDKs.
     </div>
 
-    <h2>1. Zero Data Collection</h2>
-    <p>NullMark is engineered to work completely offline, including in Airplane Mode. Specifically:</p>
+    <h2>1. Encrypted Local Vault &amp; Temporary File Hygiene</h2>
     <ul>
-      <li><strong>Documents &amp; Photos:</strong> Any PDFs, images, screenshots, or camera scans you open in NullMark remain strictly in local memory and temporary on-device storage. They are never uploaded to any external server.</li>
-      <li><strong>No Analytics or Tracking:</strong> NullMark integrates zero third-party analytics SDKs, advertising trackers, crash-reporting clouds, or telemetry endpoints.</li>
-      <li><strong>No Accounts Required:</strong> You do not create an account, sign in, or provide your name or email address to use NullMark.</li>
+      <li><strong>Protected Vault Storage:</strong> Custom Redaction Rules and your local Export Audit Log are stored inside NullMark's private Application Support directory with iOS Complete File Protection (<code>FileProtectionType.complete</code>) and excluded from iCloud and Finder backups (<code>isExcludedFromBackup = true</code>).</li>
+      <li><strong>Zero-Trace Temp Files:</strong> Temporary copies of imported files are written with Complete File Protection, excluded from backup, deleted immediately when you close a document or cancel a password prompt, and purged automatically on cold launch.</li>
+      <li><strong>App Switcher Curtain:</strong> Switching apps or locking your screen hides active documents behind a privacy curtain so iOS App Switcher previews do not expose unredacted content.</li>
     </ul>
 
-    <h2>2. On-Device Permissions</h2>
-    <ul>
-      <li><strong>Camera (Optional):</strong> Requested only when you tap <em>Scan Paper</em> to photograph a physical document for local redaction.</li>
-      <li><strong>Photo Library (Optional):</strong> Requested only when you pick a photo to redact/scrub or choose <em>Save Clean Copy to Photos</em>.</li>
-    </ul>
+    <h2>2. Device-Only Keychain Quota Counter</h2>
+    <p>To keep the free tier fair (2 free clean single-page exports of your own files, while built-in samples remain free forever), NullMark stores a single non-identifying integer counter in your device's local iOS Keychain (<code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>). It is never synced to iCloud Keychain, contains no document data or personal identifiers, and never leaves your device.</p>
 
-    <h2>3. Local Storage</h2>
-    <p>NullMark stores only your local preferences (onboarding completion, custom redaction keyword rules, local zero-leak export audit log summaries, and cached StoreKit entitlement status) in Apple's standard on-device <code>UserDefaults</code>. Deleting the app permanently removes all local data.</p>
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera (Optional):</strong> Used strictly on-device when scanning paper documents. Scanned pages never leave your device.</li>
+      <li><strong>Photo Library (System Picker &amp; Add Only):</strong> Importing photos uses Apple's out-of-process system picker so NullMark sees only the photos you select. Saving clean copies requests add-only permission.</li>
+      <li><strong>Clipboard Paste (User-Initiated):</strong> Accessed only when you tap the native iOS Paste button on the Studio home screen.</li>
+    </ul>
 
     <h2>4. In-App Purchases &amp; Subscriptions</h2>
-    <p>Optional Pro upgrades (Weekly, Annual, and Lifetime) are processed exclusively by Apple through StoreKit 2 and the App Store. NullMark never sees or receives your payment card, billing address, or Apple Account credentials. Apple's privacy policy governs App Store payment processing.</p>
+    <p>Purchases (7-Day Clean Pass, Annual Pro, Lifetime Pro, and legacy Weekly Pro renewals) are processed exclusively by Apple via StoreKit. We never receive payment cards or Apple Account credentials. Apple may send anonymous server-to-server subscription status notifications solely for billing integrity (containing zero documents or user files). See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
     <h2>5. Contact</h2>
-    <p>Questions about this Privacy Policy? Visit our <a href="./support.html" style="color:#10D98B;">Support Page</a> or email <a href="mailto:support@tandemappdev.com" style="color:#10D98B;">support@tandemappdev.com</a>.</p>
-    <p style="margin-top:32px;font-size:13px;">&copy; 2026 Tandem App Dev</p>
+    <p>Questions or deletion requests for support emails: <a href="mailto:support@tandemappdev.com?subject=NullMark%20Privacy">support@tandemappdev.com</a> (please never attach sensitive documents or IDs). See also <a href="./terms.html">Terms of Use</a> and <a href="./support.html">Support</a>.</p>
+    <p style="margin-top:32px;font-size:13px;">&copy; 2026 Tandem App Development</p>
   </div>
 </body>
 </html>
